@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxuria Clubs| Ahmedabad</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { primary: '#D4AF37', secondary: '#1a1a1a' }, borderRadius: { 'none': '0px', 'sm': '4px', DEFAULT: '8px', 'md': '12px', 'lg': '16px', 'xl': '20px', '2xl': '24px', '3xl': '32px', 'full': '9999px', 'button': '8px' } } } }</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=modern%20premium%20coworking%20space%20with%20floor%20to%20ceiling%20windows%20sophisticated%20design%20elegant%20workspace%20natural%20lighting%20contemporary%20office%20furniture%20professional%20atmosphere%20luxury%20business%20environment%20high-end%20interior%20design%20minimalist%20aesthetic%20clean%20lines%20premium%20materials&width=1920&height=1080&seq=cowork001&orientation=landscape');
+        }
+
+        .luxury-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4BC 100%);
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .location-card {
+            transition: all 0.3s ease;
+        }
+
+        .location-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-container {
+            background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .tier-card {
+            transition: all 0.3s ease;
+        }
+
+        .tier-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .amenity-icon {
+            transition: all 0.3s ease;
+        }
+
+        .amenity-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .booking-widget {
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body class="bg-white font-['Inter'] text-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="font-['Pacifico'] text-2xl text-primary">
+                    <!-- <img src="logo.png" width="60px;" alt="Logo"> --><div class="font-['Pacifico'] text-2xl text-primary mb-6">logo</div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        data-readdy="true" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#membership" class="text-gray-700 hover:text-primary transition-colors">Membership</a>
+                    <a href="#destinations" class="text-gray-700 hover:text-primary transition-colors">Destinations</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#coworking" class="text-primary font-medium">Coworking Spaces</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                    <button
+                        class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Join
+                        Now</button>
+                </div>
+                <button class="md:hidden w-8 h-8 flex items-center justify-center">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="relative min-h-screen hero-bg bg-cover bg-center bg-no-repeat">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="relative z-10 min-h-screen flex items-center">
+            <div class="w-full max-w-7xl mx-auto px-6">
+                <div class="max-w-3xl">
+                    <h1 class="font-['Playfair_Display'] text-6xl md:text-7xl font-bold text-white mb-6 text-shadow">
+                        Premium Coworking Spaces Worldwide</h1>
+                    <p class="text-xl text-white/90 mb-8 leading-relaxed text-shadow">Access exclusive luxury workspaces
+                        in prime locations across the globe. From private offices to collaborative lounges, experience
+                        productivity in sophisticated environments designed for elite professionals.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button
+                            class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">Browse
+                            Locations</button>
+                        <button
+                            class="border-2 border-white text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors whitespace-nowrap">Book
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Interactive Map Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Global Network
+                    of Premium Locations</h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto">Discover our curated collection of luxury coworking
+                    spaces in major business districts worldwide</p>
+            </div>
+            <div class="luxury-card p-8 rounded-2xl mb-8 fade-in">
+                <div class="flex flex-wrap gap-4 mb-6">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm font-medium text-gray-700">Filter by:</span>
+                        <div class="relative">
+                            <button
+                                class="region-filter-btn flex items-center space-x-2 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary transition-colors">
+                                <span>All Regions</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                        </div>
+                        <div class="relative">
+                            <button
+                                class="tier-filter-btn flex items-center space-x-2 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary transition-colors">
+                                <span>All Tiers</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                        </div>
+                        <div class="relative">
+                            <button
+                                class="amenity-filter-btn flex items-center space-x-2 px-4 py-2 border border-gray-300 rounded-lg hover:border-primary transition-colors">
+                                <span>All Amenities</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container relative h-96 rounded-2xl overflow-hidden">
+                    <div class="absolute inset-0 bg-black/10"></div>
+                    <div class="absolute top-6 left-6 bg-white/90 backdrop-blur-md p-4 rounded-lg">
+                        <h3 class="font-semibold text-gray-900 mb-2">Interactive Map</h3>
+                        <p class="text-sm text-gray-600">Click markers to view location details</p>
+                    </div>
+                    <div class="absolute top-20 right-20 w-4 h-4 bg-primary rounded-full cursor-pointer location-marker"
+                        data-location="london"></div>
+                    <div class="absolute top-32 right-32 w-4 h-4 bg-primary rounded-full cursor-pointer location-marker"
+                        data-location="paris"></div>
+                    <div class="absolute top-28 right-12 w-4 h-4 bg-primary rounded-full cursor-pointer location-marker"
+                        data-location="newyork"></div>
+                    <div class="absolute top-40 right-8 w-4 h-4 bg-primary rounded-full cursor-pointer location-marker"
+                        data-location="tokyo"></div>
+                    <div class="absolute top-48 right-24 w-4 h-4 bg-primary rounded-full cursor-pointer location-marker"
+                        data-location="singapore"></div>
+                    <div class="absolute top-52 right-16 w-4 h-4 bg-primary rounded-full cursor-pointer location-marker"
+                        data-location="dubai"></div>
+                </div>
+            </div>
+    </section>
+    <!-- Membership Tier Access -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Membership Tier
+                    Access Levels</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Unlock exclusive workspace privileges based on your
+                    membership level</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="tier-card luxury-card p-8 rounded-2xl text-center fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-gray-100 rounded-full mx-auto mb-6">
+                        <i class="ri-medal-line text-2xl text-gray-600"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4">Silver Tier</h3>
+                    <div class="text-3xl font-bold text-gray-900 mb-6">15 Locations</div>
+                    <ul class="space-y-3 text-left mb-8">
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>4 hours daily
+                            access</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Shared workspace
+                            areas</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>High-speed internet
+                        </li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Basic printing
+                            services</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Coffee & tea
+                            station</li>
+                    </ul>
+                    <button
+                        class="w-full border-2 border-gray-300 text-gray-700 px-6 py-3 !rounded-button hover:border-primary hover:text-primary transition-colors whitespace-nowrap">View
+                        Locations</button>
+                </div>
+                <div class="tier-card luxury-card p-8 rounded-2xl text-center border-2 border-primary fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-6">
+                        <i class="ri-vip-crown-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4">Gold Tier</h3>
+                    <div class="text-3xl font-bold text-primary mb-6">35 Locations</div>
+                    <ul class="space-y-3 text-left mb-8">
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>8 hours daily
+                            access</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Private office
+                            booking</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Meeting room access
+                        </li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Premium printing &
+                            scanning</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Complimentary
+                            refreshments</li>
+                    </ul>
+                    <button
+                        class="w-full bg-primary text-white px-6 py-3 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                        Locations</button>
+                </div>
+                <div class="tier-card luxury-card p-8 rounded-2xl text-center fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/20 rounded-full mx-auto mb-6">
+                        <i class="ri-vip-diamond-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4">Platinum Tier</h3>
+                    <div class="text-3xl font-bold text-gray-900 mb-6">50+ Locations</div>
+                    <ul class="space-y-3 text-left mb-8">
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Unlimited daily
+                            access</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Executive suite
+                            access</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Priority meeting
+                            room booking</li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Concierge services
+                        </li>
+                        <li class="flex items-center"><i class="ri-check-line text-primary mr-3"></i>Premium dining
+                            options</li>
+                    </ul>
+                    <button
+                        class="w-full gold-gradient text-white px-6 py-3 !rounded-button hover:opacity-90 transition-opacity whitespace-nowrap">View
+                        Locations</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Workspace Amenities -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">World-Class
+                    Amenities</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Every location features premium facilities designed
+                    to enhance your productivity and comfort</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-building-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Private Offices</h3>
+                    <p class="text-gray-600 text-sm">Fully furnished private spaces with premium furniture and natural
+                        lighting</p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-group-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Meeting Rooms</h3>
+                    <p class="text-gray-600 text-sm">State-of-the-art conference facilities with AV equipment and video
+                        conferencing</p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-wifi-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">High-Speed Internet</h3>
+                    <p class="text-gray-600 text-sm">Enterprise-grade fiber connectivity with dedicated bandwidth for
+                        seamless work</p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-sofa-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Business Lounges</h3>
+                    <p class="text-gray-600 text-sm">Comfortable networking areas with premium seating and collaborative
+                        spaces</p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-phone-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Phone Booths</h3>
+                    <p class="text-gray-600 text-sm">Soundproof private calling spaces for confidential conversations
+                    </p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-printer-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Printing Services</h3>
+                    <p class="text-gray-600 text-sm">Professional printing, scanning, and document services available
+                        24/7</p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-cup-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Refreshment Areas</h3>
+                    <p class="text-gray-600 text-sm">Premium coffee, tea, and healthy snack options throughout the day
+                    </p>
+                </div>
+                <div class="luxury-card p-6 rounded-2xl text-center fade-in">
+                    <div
+                        class="amenity-icon w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-shield-check-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">24/7 Security</h3>
+                    <p class="text-gray-600 text-sm">Round-the-clock security with keycard access and monitored entry
+                        systems</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Featured Locations -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Featured Premium
+                    Locations</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Discover our flagship coworking spaces in the world's
+                    most prestigious business districts</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="location-card luxury-card rounded-2xl overflow-hidden fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20coworking%20space%20London%20Canary%20Wharf%20modern%20office%20interior%20with%20city%20skyline%20view%20premium%20workspace%20elegant%20design%20professional%20business%20environment%20sophisticated%20furniture%20natural%20lighting%20contemporary%20architecture&width=400&height=250&seq=london001&orientation=landscape"
+                        alt="London Canary Wharf" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">London Canary Wharf</h3>
+                            <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">Gold+</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Prime financial district location with Thames views and
+                            direct transport links</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <i class="ri-wifi-line text-primary"></i>
+                                <i class="ri-group-line text-primary"></i>
+                                <i class="ri-building-line text-primary"></i>
+                            </div>
+                            <button class="text-primary text-sm font-medium hover:underline">Virtual Tour</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-card luxury-card rounded-2xl overflow-hidden fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20coworking%20space%20Manhattan%20New%20York%20modern%20office%20interior%20with%20skyscraper%20view%20premium%20workspace%20elegant%20design%20professional%20business%20environment%20sophisticated%20furniture%20natural%20lighting%20contemporary%20architecture&width=400&height=250&seq=newyork001&orientation=landscape"
+                        alt="New York Manhattan" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">New York Manhattan</h3>
+                            <span class="text-xs bg-primary/20 text-primary px-2 py-1 rounded">Platinum</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Midtown location steps from Central Park with panoramic
+                            city views</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <i class="ri-wifi-line text-primary"></i>
+                                <i class="ri-group-line text-primary"></i>
+                                <i class="ri-vip-crown-line text-primary"></i>
+                            </div>
+                            <button class="text-primary text-sm font-medium hover:underline">Virtual Tour</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-card luxury-card rounded-2xl overflow-hidden fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20coworking%20space%20Tokyo%20Shibuya%20modern%20office%20interior%20with%20city%20view%20premium%20workspace%20elegant%20design%20professional%20business%20environment%20sophisticated%20furniture%20natural%20lighting%20contemporary%20Japanese%20architecture&width=400&height=250&seq=tokyo001&orientation=landscape"
+                        alt="Tokyo Shibuya" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Tokyo Shibuya</h3>
+                            <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">Gold+</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Heart of Tokyo's business district with traditional
+                            Japanese design elements</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <i class="ri-wifi-line text-primary"></i>
+                                <i class="ri-group-line text-primary"></i>
+                                <i class="ri-building-line text-primary"></i>
+                            </div>
+                            <button class="text-primary text-sm font-medium hover:underline">Virtual Tour</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-card luxury-card rounded-2xl overflow-hidden fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20coworking%20space%20Dubai%20DIFC%20modern%20office%20interior%20with%20Burj%20Khalifa%20view%20premium%20workspace%20elegant%20design%20professional%20business%20environment%20sophisticated%20furniture%20natural%20lighting%20contemporary%20architecture&width=400&height=250&seq=dubai001&orientation=landscape"
+                        alt="Dubai DIFC" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Dubai DIFC</h3>
+                            <span class="text-xs bg-primary/20 text-primary px-2 py-1 rounded">Platinum</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">International financial center with Burj Khalifa views and
+                            luxury amenities</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <i class="ri-wifi-line text-primary"></i>
+                                <i class="ri-group-line text-primary"></i>
+                                <i class="ri-vip-diamond-line text-primary"></i>
+                            </div>
+                            <button class="text-primary text-sm font-medium hover:underline">Virtual Tour</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-card luxury-card rounded-2xl overflow-hidden fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20coworking%20space%20Singapore%20Marina%20Bay%20modern%20office%20interior%20with%20harbor%20view%20premium%20workspace%20elegant%20design%20professional%20business%20environment%20sophisticated%20furniture%20natural%20lighting%20contemporary%20architecture&width=400&height=250&seq=singapore001&orientation=landscape"
+                        alt="Singapore Marina Bay" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Singapore Marina Bay</h3>
+                            <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded">Gold+</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Waterfront business district with stunning marina and
+                            skyline views</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <i class="ri-wifi-line text-primary"></i>
+                                <i class="ri-group-line text-primary"></i>
+                                <i class="ri-building-line text-primary"></i>
+                            </div>
+                            <button class="text-primary text-sm font-medium hover:underline">Virtual Tour</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-card luxury-card rounded-2xl overflow-hidden fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20coworking%20space%20Paris%20La%20Defense%20modern%20office%20interior%20with%20Eiffel%20Tower%20view%20premium%20workspace%20elegant%20design%20professional%20business%20environment%20sophisticated%20furniture%20natural%20lighting%20contemporary%20architecture&width=400&height=250&seq=paris001&orientation=landscape"
+                        alt="Paris La Défense" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Paris La Défense</h3>
+                            <span class="text-xs bg-primary/20 text-primary px-2 py-1 rounded">Platinum</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Europe's largest business district with iconic Eiffel
+                            Tower views</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex space-x-2">
+                                <i class="ri-wifi-line text-primary"></i>
+                                <i class="ri-group-line text-primary"></i>
+                                <i class="ri-vip-crown-line text-primary"></i>
+                            </div>
+                            <button class="text-primary text-sm font-medium hover:underline">Virtual Tour</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Virtual Tours Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Immersive
+                    Virtual Tours</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience our premium locations through interactive
+                    360-degree virtual tours</p>
+            </div>
+            <div class="luxury-card p-8 rounded-2xl fade-in">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="font-['Playfair_Display'] text-3xl font-semibold mb-6">Explore Before You Visit</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Take a comprehensive virtual walkthrough of our
+                            flagship locations. Navigate through private offices, meeting rooms, and common areas to get
+                            a feel for the space and amenities.</p>
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center">
+                                <i class="ri-360-line text-primary mr-3"></i>
+                                <span>360-degree panoramic views</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-focus-3-line text-primary mr-3"></i>
+                                <span>Interactive hotspots with detailed information</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-map-pin-line text-primary mr-3"></i>
+                                <span>Room-by-room navigation</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-calendar-check-line text-primary mr-3"></i>
+                                <span>Real-time availability checking</span>
+                            </div>
+                        </div>
+                        <button
+                            class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Start
+                            Virtual Tour</button>
+                    </div>
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=virtual%20reality%20tour%20interface%20modern%20coworking%20space%20360%20degree%20view%20interactive%20navigation%20premium%20office%20interior%20technology%20showcase%20digital%20experience%20professional%20workspace%20virtual%20walkthrough&width=600&height=400&seq=vr001&orientation=landscape"
+                            alt="Virtual Tour Interface" class="w-full h-80 object-cover object-top rounded-xl">
+                        <div class="absolute inset-0 bg-black/20 rounded-xl"></div>
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-sm font-medium">
+                            <i class="ri-play-circle-line mr-1"></i>
+                            Interactive Tour
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- Booking System -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Book Your
+                    Workspace</h2>
+                <p class="text-xl text-gray-600">Reserve your preferred workspace with our streamlined booking system
+                </p>
+            </div>
+            <div class="booking-widget luxury-card p-10 rounded-2xl fade-in">
+                <form class="space-y-8">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Location</label>
+                            <div class="relative">
+                                <button type="button"
+                                    class="location-select w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-left bg-white flex items-center justify-between">
+                                    <span class="location-text text-gray-500">Select location</span>
+                                    <i class="ri-arrow-down-s-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Workspace Type</label>
+                            <div class="relative">
+                                <button type="button"
+                                    class="workspace-select w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-left bg-white flex items-center justify-between">
+                                    <span class="workspace-text text-gray-500">Select workspace</span>
+                                    <i class="ri-arrow-down-s-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Date</label>
+                            <input type="date"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Duration</label>
+                            <div class="relative">
+                                <button type="button"
+                                    class="duration-select w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-left bg-white flex items-center justify-between">
+                                    <span class="duration-text text-gray-500">Select duration</span>
+                                    <i class="ri-arrow-down-s-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Special Requirements</label>
+                        <textarea rows="3" placeholder="Any specific needs or preferences for your workspace..."
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent resize-none"></textarea>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h4 class="font-semibold text-gray-900 mb-4">Booking Summary</h4>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Base Rate</span>
+                                <span class="font-medium">$85/day</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Member Discount</span>
+                                <span class="font-medium text-green-600">-20%</span>
+                            </div>
+                            <div class="border-t pt-2 mt-2">
+                                <div class="flex justify-between font-semibold">
+                                    <span>Total</span>
+                                    <span class="text-primary">$68/day</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">Confirm
+                        Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Member Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Member Success
+                    Stories</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Hear from members who have transformed their
+                    productivity in our premium coworking spaces</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="luxury-card p-8 rounded-2xl fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"The London Canary Wharf location has become my second
+                        office. The networking opportunities and premium amenities have significantly enhanced my
+                        business operations. The private offices are impeccably designed."</p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20portrait%20successful%20businessman%20in%20luxury%20coworking%20space%20sophisticated%20executive%20premium%20business%20attire%20confident%20entrepreneur%20high-end%20professional%20environment%20polished%20appearance&width=60&height=60&seq=cowork-testimonial001&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Marcus Thompson</div>
+                            <div class="text-sm text-gray-600">Platinum Member • Investment Banking</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"Working from the Tokyo location during my business
+                        trips has been incredible. The seamless booking system and 24/7 access mean I can maintain
+                        productivity across time zones. Absolutely game-changing."</p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20portrait%20successful%20businesswoman%20in%20luxury%20coworking%20space%20sophisticated%20female%20executive%20premium%20business%20attire%20confident%20entrepreneur%20high-end%20professional%20environment&width=60&height=60&seq=cowork-testimonial002&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Sarah Chen</div>
+                            <div class="text-sm text-gray-600">Gold Member • Tech Consulting</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"The Dubai DIFC space exceeded all expectations. The
+                        executive suites are perfect for client meetings, and the concierge service arranged everything
+                        from catering to technical support. Truly world-class."</p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20portrait%20successful%20businessman%20in%20luxury%20coworking%20space%20sophisticated%20middle%20eastern%20executive%20premium%20business%20attire%20confident%20entrepreneur%20high-end%20professional%20environment&width=60&height=60&seq=cowork-testimonial003&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Ahmed Al-Rashid</div>
+                            <div class="text-sm text-gray-600">Platinum Member • Real Estate Development</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"The Manhattan location's meeting rooms are
+                        exceptional for board presentations. The AV equipment is top-notch, and the professional
+                        atmosphere impresses every client. Worth every penny of the membership."</p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20portrait%20successful%20businesswoman%20in%20luxury%20coworking%20space%20sophisticated%20female%20executive%20premium%20business%20attire%20confident%20entrepreneur%20high-end%20professional%20environment%20elegant%20appearance&width=60&height=60&seq=cowork-testimonial004&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Victoria Sterling</div>
+                            <div class="text-sm text-gray-600">Platinum Member • Legal Services</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"Singapore Marina Bay offers the perfect blend of
+                        productivity and inspiration. The harbor views from the executive lounge create an amazing work
+                        environment. The networking events are also fantastic."</p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20portrait%20successful%20businessman%20in%20luxury%20coworking%20space%20sophisticated%20asian%20executive%20premium%20business%20attire%20confident%20entrepreneur%20high-end%20professional%20environment%20polished%20appearance&width=60&height=60&seq=cowork-testimonial005&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">David Lim</div>
+                            <div class="text-sm text-gray-600">Gold Member • Financial Services</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">"The Paris La Défense location is my European
+                        headquarters. The sophisticated design and premium amenities make every workday feel special.
+                        The virtual tours helped me choose the perfect space."</p>
+                    <div class="flex items-center">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20portrait%20successful%20businesswoman%20in%20luxury%20coworking%20space%20sophisticated%20european%20female%20executive%20premium%20business%20attire%20confident%20entrepreneur%20high-end%20professional%20environment&width=60&height=60&seq=cowork-testimonial006&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Isabelle Dubois</div>
+                            <div class="text-sm text-gray-600">Platinum Member • Fashion Industry</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Location Directory -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Complete
+                    Location Directory</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Browse our comprehensive network of premium coworking
+                    spaces worldwide</p>
+            </div>
+            <div class="luxury-card p-8 rounded-2xl fade-in">
+                <div class="flex flex-col md:flex-row gap-6 mb-8">
+                    <div class="flex-1">
+                        <input type="text" placeholder="Search locations..."
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="relative">
+                            <button
+                                class="continent-filter flex items-center space-x-2 px-4 py-3 border border-gray-300 rounded-lg hover:border-primary transition-colors">
+                                <span>All Continents</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                        </div>
+                        <div class="relative">
+                            <button
+                                class="tier-access-filter flex items-center space-x-2 px-4 py-3 border border-gray-300 rounded-lg hover:border-primary transition-colors">
+                                <span>All Access Levels</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="border-b border-gray-200 pb-6">
+                        <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4 text-primary">North America
+                        </h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">New York Manhattan</div>
+                                    <div class="text-sm text-gray-600">1250 Broadway, Midtown • Open 24/7</div>
+                                    <div class="text-xs text-primary mt-1">Private Offices • Meeting Rooms • Executive
+                                        Suites</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/20 text-primary px-2 py-1 rounded mb-2 block">Platinum</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">San Francisco SOMA</div>
+                                    <div class="text-sm text-gray-600">350 Mission Street • 6:00 AM - 10:00 PM</div>
+                                    <div class="text-xs text-primary mt-1">Shared Workspace • Meeting Rooms • Phone
+                                        Booths</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/10 text-primary px-2 py-1 rounded mb-2 block">Gold+</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-b border-gray-200 pb-6">
+                        <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4 text-primary">Europe</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">London Canary Wharf</div>
+                                    <div class="text-sm text-gray-600">25 Bank Street • Open 24/7</div>
+                                    <div class="text-xs text-primary mt-1">Private Offices • Meeting Rooms • Business
+                                        Lounge</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/10 text-primary px-2 py-1 rounded mb-2 block">Gold+</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">Paris La Défense</div>
+                                    <div class="text-sm text-gray-600">Tour Areva • 7:00 AM - 9:00 PM</div>
+                                    <div class="text-xs text-primary mt-1">Executive Suites • Meeting Rooms • Concierge
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/20 text-primary px-2 py-1 rounded mb-2 block">Platinum</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-b border-gray-200 pb-6">
+                        <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4 text-primary">Asia Pacific</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">Tokyo Shibuya</div>
+                                    <div class="text-sm text-gray-600">Shibuya Sky Building • 6:00 AM - 11:00 PM</div>
+                                    <div class="text-xs text-primary mt-1">Private Offices • Meeting Rooms • Traditional
+                                        Tea Room</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/10 text-primary px-2 py-1 rounded mb-2 block">Gold+</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">Singapore Marina Bay</div>
+                                    <div class="text-sm text-gray-600">Marina Bay Financial Centre • Open 24/7</div>
+                                    <div class="text-xs text-primary mt-1">Private Offices • Meeting Rooms • Harbor View
+                                        Lounge</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/10 text-primary px-2 py-1 rounded mb-2 block">Gold+</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-['Playfair_Display'] text-2xl font-semibold mb-4 text-primary">Middle East</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">Dubai DIFC</div>
+                                    <div class="text-sm text-gray-600">Gate Village Building 3 • Open 24/7</div>
+                                    <div class="text-xs text-primary mt-1">Executive Suites • Meeting Rooms • Premium
+                                        Dining</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/20 text-primary px-2 py-1 rounded mb-2 block">Platinum</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div>
+                                    <div class="font-semibold">Doha West Bay</div>
+                                    <div class="text-sm text-gray-600">Tornado Tower • 6:00 AM - 10:00 PM</div>
+                                    <div class="text-xs text-primary mt-1">Private Offices • Meeting Rooms • Business
+                                        Center</div>
+                                </div>
+                                <div class="text-right">
+                                    <span
+                                        class="text-xs bg-primary/10 text-primary px-2 py-1 rounded mb-2 block">Gold+</span>
+                                    <button class="text-primary text-sm font-medium hover:underline">Book Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Support Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-gray-900 mb-6">Coworking
+                    Support & Assistance</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Get dedicated support for all your coworking space
+                    needs and inquiries</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="luxury-card p-8 rounded-2xl text-center fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-6">
+                        <i class="ri-phone-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-xl font-semibold mb-4">Booking Hotline</h3>
+                    <p class="text-gray-600 mb-4">Instant workspace reservations</p>
+                    <p class="text-primary font-semibold">+1 (555) COWORK-1</p>
+                    <p class="text-sm text-gray-500">Available 24/7</p>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl text-center fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-6">
+                        <i class="ri-message-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-xl font-semibold mb-4">Live Chat</h3>
+                    <p class="text-gray-600 mb-4">Real-time assistance</p>
+                    <button
+                        class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Start
+                        Chat</button>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl text-center fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-6">
+                        <i class="ri-mail-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-xl font-semibold mb-4">Email Support</h3>
+                    <p class="text-gray-600 mb-4">Detailed inquiries</p>
+                    <p class="text-primary font-semibold">coworking@elitetravel.com</p>
+                    <p class="text-sm text-gray-500">Response within 30 minutes</p>
+                </div>
+                <div class="luxury-card p-8 rounded-2xl text-center fade-in">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-6">
+                        <i class="ri-question-answer-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="font-['Playfair_Display'] text-xl font-semibold mb-4">FAQ Center</h3>
+                    <p class="text-gray-600 mb-4">Common questions</p>
+                    <button
+                        class="border-2 border-primary text-primary px-6 py-2 !rounded-button hover:bg-primary hover:text-white transition-colors whitespace-nowrap">View
+                        FAQ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="font-['Pacifico'] text-2xl text-primary mb-6">logo</div>
+                    <p class="text-gray-400 leading-relaxed">Redefining luxury travel through exclusive memberships and
+                        extraordinary experiences worldwide.</p>
+                    <div class="flex space-x-4 mt-6">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-facebook-fill"></i>
+                        </div>
+                        <div
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-instagram-line"></i>
+                        </div>
+                        <div
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-twitter-x-line"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-['Playfair_Display'] text-lg font-semibold mb-6">Membership</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition-colors">Silver Tier</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Gold Tier</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Platinum Tier</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Benefits Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-['Playfair_Display'] text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition-colors">Travel Desk</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Concierge Services</a></li>
+                        <li><a href="#" class="text-primary">Coworking Spaces</a></li>
+                        <li><a href="#"
+                                data-readdy="true" class="hover:text-primary transition-colors">Immigration Services</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-['Playfair_Display'] text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="ri-phone-line mr-3"></i>
+                            <span>+1 (555) COWORK-1</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-mail-line mr-3"></i>
+                            <span>coworking@elitetravel.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-map-pin-line mr-3"></i>
+                            <span>New York, NY 10001</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2024 Elite Travel & Vacation Membership Club. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-primary text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-primary text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-primary text-sm transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script id="scroll-animations">
+        document.addEventListener('DOMContentLoaded', function () {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+    <script id="map-interactions">
+        document.addEventListener('DOMContentLoaded', function () {
+            const locationMarkers = document.querySelectorAll('.location-marker');
+            locationMarkers.forEach(marker => {
+                marker.addEventListener('click', function () {
+                    const location = this.dataset.location;
+                    alert(`Showing details for ${location} location`);
+                });
+                marker.addEventListener('mouseenter', function () {
+                    this.style.transform = 'scale(1.5)';
+                    this.style.transition = 'transform 0.2s ease';
+                });
+                marker.addEventListener('mouseleave', function () {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+    <script id="booking-system">
+        document.addEventListener('DOMContentLoaded', function () {
+            const locationSelect = document.querySelector('.location-select');
+            const workspaceSelect = document.querySelector('.workspace-select');
+            const durationSelect = document.querySelector('.duration-select');
+            const locations = ['London Canary Wharf', 'New York Manhattan', 'Tokyo Shibuya', 'Dubai DIFC', 'Singapore Marina Bay', 'Paris La Défense'];
+            const workspaceTypes = ['Shared Workspace', 'Private Office', 'Meeting Room', 'Executive Suite', 'Phone Booth'];
+            const durations = ['2 Hours', '4 Hours', 'Half Day', 'Full Day', 'Weekly', 'Monthly'];
+            function createDropdown(button, options, textElement) {
+                button.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const existing = document.querySelector('.custom-dropdown');
+                    if (existing) existing.remove();
+                    const dropdown = document.createElement('div');
+                    dropdown.className = 'custom-dropdown absolute top-full left-0 w-full bg-white border border-gray-300 rounded-lg mt-1 z-20 max-h-48 overflow-y-auto';
+                    dropdown.innerHTML = options.map(option =>
+                        `<div class="dropdown-option px-4 py-2 hover:bg-gray-50 cursor-pointer">${option}</div>`
+                    ).join('');
+                    button.parentElement.appendChild(dropdown);
+                    dropdown.querySelectorAll('.dropdown-option').forEach(option => {
+                        option.addEventListener('click', function () {
+                            textElement.textContent = this.textContent;
+                            textElement.classList.remove('text-gray-500');
+                            dropdown.remove();
+                        });
+                    });
+                });
+            }
+            createDropdown(locationSelect, locations, document.querySelector('.location-text'));
+            createDropdown(workspaceSelect, workspaceTypes, document.querySelector('.workspace-text'));
+            createDropdown(durationSelect, durations, document.querySelector('.duration-text'));
+            document.addEventListener('click', function (e) {
+                if (!e.target.closest('.location-select') && !e.target.closest('.workspace-select') && !e.target.closest('.duration-select')) {
+                    const dropdown = document.querySelector('.custom-dropdown');
+                    if (dropdown) dropdown.remove();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

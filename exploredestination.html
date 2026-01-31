@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxuria Clubs| Ahmedabad</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { primary: '#D4AF37', secondary: '#1a1a1a' }, borderRadius: { 'none': '0px', 'sm': '4px', DEFAULT: '8px', 'md': '12px', 'lg': '16px', 'xl': '20px', '2xl': '24px', '3xl': '32px', 'full': '9999px', 'button': '8px' } } } }</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-destinations-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=luxury%20world%20travel%20destinations%20collage%20with%20pristine%20beaches%2C%20mountain%20resorts%2C%20elegant%20architecture%2C%20sophisticated%20travel%20photography%2C%20premium%20hospitality%20destinations%2C%20exclusive%20luxury%20locations%20around%20the%20globe&width=1920&height=600&seq=desthero001&orientation=landscape');
+        }
+
+        .luxury-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .destination-card {
+            transition: all 0.3s ease;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .map-container {
+            background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png');
+        }
+
+        .custom-checkbox {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #D4AF37;
+            border-radius: 4px;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .custom-checkbox:checked {
+            background-color: #D4AF37;
+        }
+
+        .custom-checkbox:checked::after {
+            content: '✓';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .custom-radio {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #D4AF37;
+            border-radius: 50%;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .custom-radio:checked {
+            background-color: #D4AF37;
+        }
+
+        .custom-radio:checked::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background-color: white;
+            border-radius: 50%;
+        }
+
+        .custom-range {
+            appearance: none;
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: #e5e7eb;
+            outline: none;
+        }
+
+        .custom-range::-webkit-slider-thumb {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #D4AF37;
+            cursor: pointer;
+        }
+
+        .custom-range::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #D4AF37;
+            cursor: pointer;
+            border: none;
+        }
+    </style>
+</head>
+
+<body class="bg-white font-['Inter'] text-gray-900">
+
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="font-['Pacifico'] text-2xl text-primary"><img src="logo.png" width="60px;" alt="Logo"></div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        data-readdy="true" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#membership" class="text-gray-700 hover:text-primary transition-colors">Membership</a>
+                    <a href="#destinations" class="text-primary font-semibold">Destinations</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-primary transition-colors">Gallery</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                    <button
+                        class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Join
+                        Now</button>
+                </div>
+                <button class="md:hidden w-8 h-8 flex items-center justify-center">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-20 pb-16 hero-destinations-bg bg-cover bg-center bg-no-repeat">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center py-20">
+                    <nav class="flex justify-center mb-8">
+                        <div class="flex items-center space-x-2 text-white/80 text-sm">
+                            <a href="#"
+                                data-readdy="true" class="hover:text-white transition-colors">Home</a>
+                            <i class="ri-arrow-right-s-line"></i>
+                            <span class="text-white">Destinations</span>
+                        </div>
+                    </nav>
+                    <h1 class="font-['Playfair_Display'] text-5xl md:text-6xl font-bold text-white mb-6 text-shadow">
+                        Discover Luxury Destinations</h1>
+                    <p class="text-xl text-white/90 max-w-3xl mx-auto text-shadow">Explore our curated collection of the
+                        world's most exclusive resorts and destinations, available exclusively to our members</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-4 gap-8">
+                <div class="lg:col-span-3">
+                    <div class="flex flex-wrap items-center gap-4 mb-6">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-sm font-medium text-gray-700">Type:</span>
+                            <div class="flex space-x-2">
+                                <button
+                                    class="px-4 py-2 bg-primary text-white rounded-full text-sm font-medium whitespace-nowrap !rounded-button">All</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Beach</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Mountain</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Urban</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Safari</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Island</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-4 mb-6">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-sm font-medium text-gray-700">Region:</span>
+                            <div class="flex space-x-2">
+                                <button
+                                    class="px-4 py-2 bg-primary text-white rounded-full text-sm font-medium whitespace-nowrap !rounded-button">All
+                                    Regions</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Asia-Pacific</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Europe</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Americas</button>
+                                <button
+                                    class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">Africa</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-4">
+                            <div class="relative">
+                                <input type="text" placeholder="Search destinations..."
+                                    class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm w-64">
+                                <i
+                                    class="ri-search-line absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm font-medium text-gray-700">Sort by:</span>
+                                <div class="relative">
+                                    <button
+                                        class="flex items-center space-x-2 px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors text-sm">
+                                        <span>Popularity</span>
+                                        <i class="ri-arrow-down-s-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <button class="p-2 bg-primary text-white rounded-lg">
+                                <i class="ri-grid-line"></i>
+                            </button>
+                            <button
+                                class="p-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition-colors">
+                                <i class="ri-list-check"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-1">
+                    <div class="bg-gray-50 rounded-xl p-6">
+                        <h3 class="font-['Playfair_Display'] text-lg font-semibold mb-4">Quick Filters</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="text-sm font-medium text-gray-700 mb-2 block">Activities</label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="custom-checkbox mr-3">
+                                        <span class="text-sm">Adventure</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="custom-checkbox mr-3">
+                                        <span class="text-sm">Wellness</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="custom-checkbox mr-3">
+                                        <span class="text-sm">Culture</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="checkbox" class="custom-checkbox mr-3">
+                                        <span class="text-sm">Romance</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="text-sm font-medium text-gray-700 mb-2 block">Price Range (per
+                                    night)</label>
+                                <input type="range" min="500" max="5000" value="2000" class="custom-range w-full">
+                                <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                    <span>$500</span>
+                                    <span>$5000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <h2 class="font-['Playfair_Display'] text-3xl font-bold text-gray-900 mb-4">Interactive World Map</h2>
+                <p class="text-gray-600">Click on any destination marker to explore luxury resorts around the globe</p>
+            </div>
+            <div class="relative bg-white rounded-2xl overflow-hidden shadow-lg">
+                <div class="map-container bg-cover bg-center bg-no-repeat h-96 relative">
+                    <div class="absolute top-4 right-4 flex flex-col space-y-2">
+                        <button
+                            class="w-10 h-10 bg-white rounded-lg shadow-md flex items-center justify-center hover:bg-gray-50 transition-colors">
+                            <i class="ri-add-line text-gray-700"></i>
+                        </button>
+                        <button
+                            class="w-10 h-10 bg-white rounded-lg shadow-md flex items-center justify-center hover:bg-gray-50 transition-colors">
+                            <i class="ri-subtract-line text-gray-700"></i>
+                        </button>
+                    </div>
+                    <div class="absolute top-20 left-1/4 w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse">
+                    </div>
+                    <div class="absolute top-32 right-1/3 w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse">
+                    </div>
+                    <div
+                        class="absolute bottom-24 left-1/3 w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse">
+                    </div>
+                    <div class="absolute top-28 left-2/3 w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse">
+                    </div>
+                    <div
+                        class="absolute bottom-32 right-1/4 w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between mb-8">
+                <div>
+                    <h2 class="font-['Playfair_Display'] text-3xl font-bold text-gray-900 mb-2">Featured Destinations
+                    </h2>
+                    <p class="text-gray-600">147 luxury destinations found</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="destination-card bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20overwater%20bungalows%20in%20Maldives%20with%20crystal%20clear%20turquoise%20lagoon%2C%20pristine%20white%20sand%20beaches%2C%20tropical%20paradise%20resort%2C%20elegant%20modern%20architecture%2C%20peaceful%20serenity%2C%20premium%20hospitality%20destination&width=400&height=300&seq=destcard001&orientation=landscape"
+                            alt="Four Seasons Maldives" class="w-full h-64 object-cover object-top">
+                        <button
+                            class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <i class="ri-heart-line text-gray-700"></i>
+                        </button>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="flex items-center space-x-1">
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <span class="text-white text-sm font-medium ml-2">5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-['Playfair_Display'] text-xl font-semibold text-gray-900">Four Seasons
+                                    Maldives</h3>
+                                <p class="text-gray-600 text-sm">Kuda Huraa, Maldives</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$2,850</div>
+                                <div class="text-sm text-gray-500 line-through">$3,200</div>
+                                <div class="text-xs text-green-600 font-medium">Member Price</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 mb-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="ri-swimming-pool-line mr-1"></i>
+                                <span>Spa</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-restaurant-line mr-1"></i>
+                                <span>Fine Dining</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-sailboat-line mr-1"></i>
+                                <span>Water Sports</span>
+                            </div>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                            Details</button>
+                    </div>
+                </div>
+
+                <div class="destination-card bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20mountain%20resort%20in%20Swiss%20Alps%20with%20snow-capped%20peaks%2C%20elegant%20chalet%20architecture%2C%20pristine%20alpine%20landscape%2C%20sophisticated%20winter%20retreat%2C%20premium%20ski%20destination%2C%20serene%20mountain%20luxury&width=400&height=300&seq=destcard002&orientation=landscape"
+                            alt="The Chedi Andermatt" class="w-full h-64 object-cover object-top">
+                        <button
+                            class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <i class="ri-heart-line text-gray-700"></i>
+                        </button>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="flex items-center space-x-1">
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <span class="text-white text-sm font-medium ml-2">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-['Playfair_Display'] text-xl font-semibold text-gray-900">The Chedi
+                                    Andermatt</h3>
+                                <p class="text-gray-600 text-sm">Andermatt, Switzerland</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$1,950</div>
+                                <div class="text-sm text-gray-500 line-through">$2,400</div>
+                                <div class="text-xs text-green-600 font-medium">Member Price</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 mb-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="ri-mountain-line mr-1"></i>
+                                <span>Skiing</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-fire-line mr-1"></i>
+                                <span>Spa</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-restaurant-line mr-1"></i>
+                                <span>Gourmet</span>
+                            </div>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                            Details</button>
+                    </div>
+                </div>
+
+                <div class="destination-card bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20beachfront%20resort%20in%20Santorini%20Greece%20with%20white%20architecture%2C%20blue%20domed%20buildings%2C%20stunning%20sunset%20views%2C%20elegant%20Mediterranean%20design%2C%20premium%20hospitality%2C%20romantic%20luxury%20destination&width=400&height=300&seq=destcard003&orientation=landscape"
+                            alt="Canaves Oia Santorini" class="w-full h-64 object-cover object-top">
+                        <button
+                            class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <i class="ri-heart-line text-gray-700"></i>
+                        </button>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="flex items-center space-x-1">
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <span class="text-white text-sm font-medium ml-2">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-['Playfair_Display'] text-xl font-semibold text-gray-900">Canaves Oia
+                                    Santorini</h3>
+                                <p class="text-gray-600 text-sm">Oia, Santorini, Greece</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$1,650</div>
+                                <div class="text-sm text-gray-500 line-through">$2,100</div>
+                                <div class="text-xs text-green-600 font-medium">Member Price</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 mb-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="ri-sun-line mr-1"></i>
+                                <span>Sunset Views</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-swimming-pool-line mr-1"></i>
+                                <span>Infinity Pool</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-heart-line mr-1"></i>
+                                <span>Romance</span>
+                            </div>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                            Details</button>
+                    </div>
+                </div>
+
+                <div class="destination-card bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20safari%20lodge%20in%20African%20savanna%20with%20elegant%20tented%20accommodations%2C%20wildlife%20viewing%2C%20sophisticated%20outdoor%20luxury%2C%20premium%20safari%20experience%2C%20natural%20landscape%2C%20exclusive%20wilderness%20retreat&width=400&height=300&seq=destcard004&orientation=landscape"
+                            alt="Singita Grumeti" class="w-full h-64 object-cover object-top">
+                        <button
+                            class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <i class="ri-heart-line text-gray-700"></i>
+                        </button>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="flex items-center space-x-1">
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <span class="text-white text-sm font-medium ml-2">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-['Playfair_Display'] text-xl font-semibold text-gray-900">Singita
+                                    Grumeti</h3>
+                                <p class="text-gray-600 text-sm">Serengeti, Tanzania</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$3,200</div>
+                                <div class="text-sm text-gray-500 line-through">$4,000</div>
+                                <div class="text-xs text-green-600 font-medium">Member Price</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 mb-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="ri-camera-line mr-1"></i>
+                                <span>Safari</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-leaf-line mr-1"></i>
+                                <span>Wildlife</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-tent-line mr-1"></i>
+                                <span>Luxury Tents</span>
+                            </div>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                            Details</button>
+                    </div>
+                </div>
+
+                <div class="destination-card bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20resort%20in%20Bora%20Bora%20with%20overwater%20bungalows%2C%20pristine%20lagoon%2C%20tropical%20paradise%2C%20elegant%20Polynesian%20architecture%2C%20premium%20hospitality%2C%20crystal%20clear%20waters%2C%20peaceful%20luxury%20destination&width=400&height=300&seq=destcard005&orientation=landscape"
+                            alt="St. Regis Bora Bora" class="w-full h-64 object-cover object-top">
+                        <button
+                            class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <i class="ri-heart-line text-gray-700"></i>
+                        </button>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="flex items-center space-x-1">
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <span class="text-white text-sm font-medium ml-2">4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-['Playfair_Display'] text-xl font-semibold text-gray-900">St. Regis Bora
+                                    Bora</h3>
+                                <p class="text-gray-600 text-sm">Bora Bora, French Polynesia</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$2,400</div>
+                                <div class="text-sm text-gray-500 line-through">$3,000</div>
+                                <div class="text-xs text-green-600 font-medium">Member Price</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 mb-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="ri-water-flash-line mr-1"></i>
+                                <span>Overwater</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-sailboat-line mr-1"></i>
+                                <span>Water Sports</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-heart-line mr-1"></i>
+                                <span>Honeymoon</span>
+                            </div>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                            Details</button>
+                    </div>
+                </div>
+
+                <div class="destination-card bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20ryokan%20resort%20in%20Japan%20with%20traditional%20architecture%2C%20zen%20gardens%2C%20hot%20springs%2C%20elegant%20Japanese%20design%2C%20serene%20mountain%20landscape%2C%20premium%20hospitality%2C%20peaceful%20luxury%20retreat&width=400&height=300&seq=destcard006&orientation=landscape"
+                            alt="Aman Tokyo" class="w-full h-64 object-cover object-top">
+                        <button
+                            class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <i class="ri-heart-line text-gray-700"></i>
+                        </button>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="flex items-center space-x-1">
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <i class="ri-star-fill text-primary text-sm"></i>
+                                <span class="text-white text-sm font-medium ml-2">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-['Playfair_Display'] text-xl font-semibold text-gray-900">Aman Tokyo
+                                </h3>
+                                <p class="text-gray-600 text-sm">Tokyo, Japan</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$1,800</div>
+                                <div class="text-sm text-gray-500 line-through">$2,200</div>
+                                <div class="text-xs text-green-600 font-medium">Member Price</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4 mb-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="ri-leaf-line mr-1"></i>
+                                <span>Zen Gardens</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-fire-line mr-1"></i>
+                                <span>Hot Springs</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-building-line mr-1"></i>
+                                <span>City Views</span>
+                            </div>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">View
+                            Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center mt-12">
+                <div class="flex items-center space-x-2">
+                    <button
+                        class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors">Previous</button>
+                    <button class="px-4 py-2 bg-primary text-white rounded-lg">1</button>
+                    <button
+                        class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors">2</button>
+                    <button
+                        class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors">3</button>
+                    <span class="px-2">...</span>
+                    <button
+                        class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors">12</button>
+                    <button
+                        class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors">Next</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="booking-sidebar"
+        class="fixed right-6 top-1/2 transform -translate-y-1/2 w-80 bg-white rounded-2xl shadow-2xl p-6 z-40 hidden lg:block">
+        <h3 class="font-['Playfair_Display'] text-xl font-semibold mb-4">Quick Booking</h3>
+        <div class="space-y-4">
+            <div class="grid grid-cols-2 gap-3">
+                <div>
+                    <label class="text-sm font-medium text-gray-700 block mb-1">Check-in</label>
+                    <input type="date"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                </div>
+                <div>
+                    <label class="text-sm font-medium text-gray-700 block mb-1">Check-out</label>
+                    <input type="date"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                </div>
+            </div>
+            <div>
+                <label class="text-sm font-medium text-gray-700 block mb-1">Guests</label>
+                <div class="relative">
+                    <button
+                        class="w-full px-3 py-2 border border-gray-300 rounded-lg text-left flex items-center justify-between text-sm">
+                        <span>2 Adults, 0 Children</span>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </button>
+                </div>
+            </div>
+            <div>
+                <label class="text-sm font-medium text-gray-700 block mb-1">Room Type</label>
+                <div class="space-y-2">
+                    <label class="flex items-center">
+                        <input type="radio" name="room" class="custom-radio mr-3" checked>
+                        <span class="text-sm">Ocean Villa - $2,850/night</span>
+                    </label>
+                    <label class="flex items-center">
+                        <input type="radio" name="room" class="custom-radio mr-3">
+                        <span class="text-sm">Beach Suite - $1,950/night</span>
+                    </label>
+                </div>
+            </div>
+            <div class="border-t pt-4">
+                <div class="flex justify-between items-center mb-2">
+                    <span class="text-sm text-gray-600">3 nights × $2,850</span>
+                    <span class="text-sm font-medium">$8,550</span>
+                </div>
+                <div class="flex justify-between items-center mb-2">
+                    <span class="text-sm text-gray-600">Member discount</span>
+                    <span class="text-sm font-medium text-green-600">-$1,050</span>
+                </div>
+                <div class="flex justify-between items-center font-semibold">
+                    <span>Total</span>
+                    <span>$7,500</span>
+                </div>
+            </div>
+            <button
+                class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">Book
+                Now</button>
+        </div>
+    </div>
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <h2 class="font-['Playfair_Display'] text-3xl font-bold text-gray-900 mb-4">Member Reviews</h2>
+                <p class="text-gray-600">Authentic experiences shared by our valued members</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20business%20portrait%20of%20elegant%20woman%20in%20luxury%20setting%2C%20sophisticated%20professional%20headshot%2C%20premium%20business%20photography%2C%20refined%20executive%20portrait%2C%20high-end%20corporate%20image&width=60&height=60&seq=review001&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Alexandra Chen</div>
+                            <div class="text-sm text-gray-600">Platinum Member</div>
+                            <div class="flex text-primary text-sm mt-1">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"The Four Seasons Maldives exceeded every
+                        expectation. The overwater villa was pristine, and the personalized service made our anniversary
+                        truly unforgettable. Worth every penny of the membership."</p>
+                    <div class="mt-4 text-xs text-gray-500">Stayed at Four Seasons Maldives • November 2024</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20business%20portrait%20of%20distinguished%20gentleman%20in%20luxury%20setting%2C%20sophisticated%20executive%20headshot%2C%20premium%20business%20photography%2C%20refined%20professional%20portrait%2C%20high-end%20corporate%20image&width=60&height=60&seq=review002&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">James Morrison</div>
+                            <div class="text-sm text-gray-600">Gold Member</div>
+                            <div class="flex text-primary text-sm mt-1">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"Singita Grumeti provided the most incredible
+                        safari experience. The wildlife encounters were breathtaking, and the luxury tented
+                        accommodation was beyond compare. Absolutely magical."</p>
+                    <div class="mt-4 text-xs text-gray-500">Stayed at Singita Grumeti • October 2024</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20business%20portrait%20of%20elegant%20businesswoman%20in%20luxury%20setting%2C%20sophisticated%20female%20executive%20headshot%2C%20premium%20business%20photography%2C%20refined%20professional%20portrait%2C%20high-end%20corporate%20image&width=60&height=60&seq=review003&orientation=squarish"
+                            alt="Member" class="w-12 h-12 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <div class="font-semibold">Isabella Rodriguez</div>
+                            <div class="text-sm text-gray-600">Platinum Member</div>
+                            <div class="flex text-primary text-sm mt-1">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"The sunset views from Canaves Oia were absolutely
+                        stunning. The infinity pool and exceptional service made our honeymoon perfect. The member
+                        benefits made it even more special."</p>
+                    <div class="mt-4 text-xs text-gray-500">Stayed at Canaves Oia Santorini • September 2024</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <h2 class="font-['Playfair_Display'] text-3xl font-bold text-gray-900 mb-4">Similar Destinations</h2>
+                <p class="text-gray-600">Discover more luxury experiences you might love</p>
+            </div>
+            <div class="flex space-x-6 overflow-x-auto pb-4">
+                <div class="flex-shrink-0 w-64">
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20beach%20resort%20in%20Seychelles%20with%20pristine%20white%20sand%20beaches%2C%20crystal%20clear%20waters%2C%20tropical%20paradise%2C%20elegant%20resort%20architecture%2C%20premium%20hospitality%2C%20exclusive%20island%20destination&width=300&height=200&seq=similar001&orientation=landscape"
+                            alt="Seychelles" class="w-full h-40 object-cover object-top">
+                        <div class="p-4">
+                            <h3 class="font-['Playfair_Display'] text-lg font-semibold">Four Seasons Seychelles</h3>
+                            <p class="text-sm text-gray-600">Mahé, Seychelles</p>
+                            <div class="flex items-center justify-between mt-2">
+                                <div class="flex text-primary text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <div class="text-sm font-semibold">$2,650/night</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-shrink-0 w-64">
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20desert%20resort%20in%20Dubai%20with%20elegant%20Arabian%20architecture%2C%20golden%20sand%20dunes%2C%20sophisticated%20Middle%20Eastern%20design%2C%20premium%20hospitality%2C%20exclusive%20desert%20luxury%20experience&width=300&height=200&seq=similar002&orientation=landscape"
+                            alt="Dubai" class="w-full h-40 object-cover object-top">
+                        <div class="p-4">
+                            <h3 class="font-['Playfair_Display'] text-lg font-semibold">Al Maha Desert Resort</h3>
+                            <p class="text-sm text-gray-600">Dubai, UAE</p>
+                            <div class="flex items-center justify-between mt-2">
+                                <div class="flex text-primary text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <div class="text-sm font-semibold">$1,850/night</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-shrink-0 w-64">
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20vineyard%20resort%20in%20Tuscany%20Italy%20with%20rolling%20hills%2C%20elegant%20villa%20architecture%2C%20sophisticated%20countryside%20luxury%2C%20premium%20wine%20country%20experience%2C%20refined%20Italian%20hospitality&width=300&height=200&seq=similar003&orientation=landscape"
+                            alt="Tuscany" class="w-full h-40 object-cover object-top">
+                        <div class="p-4">
+                            <h3 class="font-['Playfair_Display'] text-lg font-semibold">Castello di Casole</h3>
+                            <p class="text-sm text-gray-600">Tuscany, Italy</p>
+                            <div class="flex items-center justify-between mt-2">
+                                <div class="flex text-primary text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <div class="text-sm font-semibold">$1,450/night</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-shrink-0 w-64">
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=luxury%20rainforest%20resort%20in%20Costa%20Rica%20with%20lush%20tropical%20vegetation%2C%20elegant%20eco-luxury%20architecture%2C%20sophisticated%20nature%20retreat%2C%20premium%20eco-tourism%20experience%2C%20exclusive%20jungle%20luxury&width=300&height=200&seq=similar004&orientation=landscape"
+                            alt="Costa Rica" class="w-full h-40 object-cover object-top">
+                        <div class="p-4">
+                            <h3 class="font-['Playfair_Display'] text-lg font-semibold">Nayara Gardens</h3>
+                            <p class="text-sm text-gray-600">Arenal, Costa Rica</p>
+                            <div class="flex items-center justify-between mt-2">
+                                <div class="flex text-primary text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <div class="text-sm font-semibold">$1,250/night</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="font-['Pacifico'] text-2xl text-primary mb-6">logo</div>
+                    <p class="text-gray-400 leading-relaxed">Redefining luxury travel through exclusive memberships and
+                        extraordinary experiences worldwide.</p>
+                    <div class="flex space-x-4 mt-6">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-facebook-fill"></i>
+                        </div>
+                        <div
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-instagram-line"></i>
+                        </div>
+                        <div
+                            class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-twitter-x-line"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-['Playfair_Display'] text-lg font-semibold mb-6">Membership</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition-colors">Silver Tier</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Gold Tier</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Platinum Tier</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Benefits Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-['Playfair_Display'] text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-primary transition-colors">Travel Desk</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Concierge Services</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Coworking Spaces</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Immigration Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-['Playfair_Display'] text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="ri-phone-line mr-3"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-mail-line mr-3"></i>
+                            <span>info@elitetravel.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-map-pin-line mr-3"></i>
+                            <span>New York, NY 10001</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2024 Elite Travel & Vacation Membership Club. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-primary text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-primary text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-primary text-sm transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="scroll-animations">
+        document.addEventListener('DOMContentLoaded', function () {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+
+    <script id="filter-functionality">
+        document.addEventListener('DOMContentLoaded', function () {
+            const typeFilters = document.querySelectorAll('section:nth-child(3) .flex:first-child button');
+            const regionFilters = document.querySelectorAll('section:nth-child(3) .flex:nth-child(2) button');
+
+            typeFilters.forEach(button => {
+                button.addEventListener('click', function () {
+                    typeFilters.forEach(btn => {
+                        btn.classList.remove('bg-primary', 'text-white');
+                        btn.classList.add('bg-gray-100', 'text-gray-700');
+                    });
+                    this.classList.remove('bg-gray-100', 'text-gray-700');
+                    this.classList.add('bg-primary', 'text-white');
+                });
+            });
+
+            regionFilters.forEach(button => {
+                button.addEventListener('click', function () {
+                    regionFilters.forEach(btn => {
+                        btn.classList.remove('bg-primary', 'text-white');
+                        btn.classList.add('bg-gray-100', 'text-gray-700');
+                    });
+                    this.classList.remove('bg-gray-100', 'text-gray-700');
+                    this.classList.add('bg-primary', 'text-white');
+                });
+            });
+        });
+    </script>
+
+    <script id="destination-interactions">
+        document.addEventListener('DOMContentLoaded', function () {
+            const heartButtons = document.querySelectorAll('.destination-card button:first-child');
+            const viewButtons = document.querySelectorAll('.destination-card button:last-child');
+
+            heartButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const icon = this.querySelector('i');
+                    if (icon.classList.contains('ri-heart-line')) {
+                        icon.classList.remove('ri-heart-line');
+                        icon.classList.add('ri-heart-fill');
+                        this.classList.add('text-red-500');
+                    } else {
+                        icon.classList.remove('ri-heart-fill');
+                        icon.classList.add('ri-heart-line');
+                        this.classList.remove('text-red-500');
+                    }
+                });
+            });
+
+            viewButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const sidebar = document.getElementById('booking-sidebar');
+                    sidebar.classList.remove('hidden');
+                });
+            });
+        });
+    </script>
+
+    <script id="booking-sidebar-functionality">
+        document.addEventListener('DOMContentLoaded', function () {
+            const sidebar = document.getElementById('booking-sidebar');
+            const guestButton = sidebar.querySelector('button');
+            let isGuestDropdownOpen = false;
+
+            guestButton.addEventListener('click', function () {
+                isGuestDropdownOpen = !isGuestDropdownOpen;
+            });
+
+            document.addEventListener('click', function (e) {
+                if (!sidebar.contains(e.target)) {
+                    sidebar.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+    <script id="map-interactions">
+        document.addEventListener('DOMContentLoaded', function () {
+            const mapPins = document.querySelectorAll('.map-container .w-4.h-4');
+            const zoomButtons = document.querySelectorAll('.map-container button');
+
+            mapPins.forEach(pin => {
+                pin.addEventListener('click', function () {
+                    const tooltip = document.createElement('div');
+                    tooltip.className = 'absolute bg-white rounded-lg shadow-lg p-3 z-10';
+                    tooltip.style.left = this.offsetLeft + 20 + 'px';
+                    tooltip.style.top = this.offsetTop - 10 + 'px';
+                    tooltip.innerHTML = `
+<div class="text-sm font-semibold">Luxury Resort</div>
+<div class="text-xs text-gray-600">Click to explore</div>
+`;
+                    this.parentElement.appendChild(tooltip);
+                    setTimeout(() => tooltip.remove(), 3000);
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
